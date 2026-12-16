@@ -1,0 +1,251 @@
+/* ==========================================================
+   Chris Avanessian
+   Shared website stylesheet
+   Loaded after Bootstrap 3.3.7
+   ========================================================== */
+
+
+/* Navigation
+   ---------------------------------------------------------- */
+
+.site-navigation {
+  font-size: 20px;
+}
+
+.navbar-inverse .navbar-nav > li > a[aria-current="page"],
+.navbar-inverse .navbar-nav > li > a[aria-current="page"]:hover,
+.navbar-inverse .navbar-nav > li > a[aria-current="page"]:focus {
+  color: #78e2e2;
+}
+
+
+/* Main content
+   ---------------------------------------------------------- */
+
+.index-page .biography {
+  margin-top: 3%;
+  text-align: left;
+  font-size: 19px;
+}
+
+.art-page main,
+.research-page main {
+  font-size: 19px;
+}
+
+.publications-page main {
+  font-size: 20px;
+}
+
+.index-page .main-photograph {
+  margin: 0;
+  padding: 0;
+}
+
+.index-page .main-photograph figcaption {
+  margin: 0 0 10px;
+}
+
+.page-title {
+  font-size: 30px;
+}
+
+
+/* Contact sidebar
+   ---------------------------------------------------------- */
+
+.site-name {
+  font-family: "Oswald", sans-serif;
+  font-size: 40px;
+}
+
+.site-name a,
+.site-name a:hover,
+.site-name a:focus {
+  color: black;
+}
+
+.contact-email {
+  margin-bottom: 3.5em;
+}
+
+.contact-email a,
+.contact-email a:hover,
+.contact-email a:focus {
+  color: #333;
+  font-size: 19px;
+}
+
+.contact-position {
+  font-size: 18px;
+  margin-bottom: 1em;
+}
+
+.contact-institution {
+  font-size: 18px;
+  margin-bottom: 0;
+}
+
+.contact-division {
+  font-size: 16px;
+  margin-bottom: 1em;
+}
+
+.contact-location {
+  font-size: 18px;
+}
+
+
+/* Social media icons
+   ---------------------------------------------------------- */
+
+.social-icons {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.social-icons img {
+  display: block;
+  width: 40px;
+  height: 40px;
+  transition: transform 0.4s ease;
+}
+
+.social-icons a:hover img,
+.social-icons a:focus-visible img {
+  transform: scale(1.3);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .social-icons img {
+    transition: none;
+  }
+}
+
+
+/* Artwork
+   ---------------------------------------------------------- */
+
+.art-page .art-figure {
+  margin-bottom: 50px;
+}
+
+
+/* Research
+   ---------------------------------------------------------- */
+
+.research-page h1 {
+  margin-bottom: 50px;
+}
+
+.research-page h2 {
+  margin-bottom: 30px;
+}
+
+.research-page h3 {
+  margin-bottom: 0;
+}
+
+.research-page .contribution,
+.research-page .principal-investigator {
+  font-size: 16px;
+}
+
+.research-page .figure-cooling {
+  max-height: 180px;
+  margin-bottom: 15px;
+}
+
+.research-page .figure-spectroscopy {
+  max-height: 250px;
+  margin-bottom: 10px;
+}
+
+.research-page .figure-standard {
+  max-height: 250px;
+  margin-bottom: 15px;
+}
+
+.research-page .video-link,
+.research-page .video-link:hover,
+.research-page .video-link:focus {
+  background: red;
+  color: white;
+  padding: 3px;
+  border: 1px solid black;
+  margin: 0;
+}
+
+
+/* Publications
+   ---------------------------------------------------------- */
+
+.publications-page .article,
+.publications-page .free {
+  color: black;
+  padding: 3px;
+  border: 1px solid black;
+}
+
+.publications-page .article {
+  background: #89c5ea;
+}
+
+.publications-page .free {
+  background: #b1d2ac;
+}
+
+.publications-page .article:hover,
+.publications-page .article:focus,
+.publications-page .free:hover,
+.publications-page .free:focus {
+  color: #23527c;
+}
+
+.publications-page .info {
+  font-size: 16px;
+  margin: 0;
+}
+
+.publications-page .publication-figure {
+  max-height: 185px;
+}
+
+.publications-page .publication-list > li {
+  padding-bottom: 1.42857143em;
+}
+
+
+/* Responsive image sizing
+   ---------------------------------------------------------- */
+
+/*
+   Preserve the original natural image sizing behavior
+   while allowing HTML dimensions to reserve space.
+*/
+
+img.img-responsive[width][height] {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+}
+
+
+/* Vertical spacing
+   ---------------------------------------------------------- */
+
+.space-one {
+  display: block;
+  height: 1.42857143em;
+}
+
+.space-two {
+  display: block;
+  height: 2.85714286em;
+}
+
+.paragraph-gap {
+  display: block;
+  height: 1.42857143em;
+}
