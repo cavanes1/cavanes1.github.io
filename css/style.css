@@ -1,12 +1,6 @@
-/* ==========================================================
-   Chris Avanessian
-   Shared website stylesheet
-   Loaded after Bootstrap 3.3.7
-   ========================================================== */
+/* Chris Avanessian | Bootstrap 3.3.7 */
 
-
-/* Navigation
-   ---------------------------------------------------------- */
+/* Navigation */
 
 .site-navigation {
   font-size: 20px;
@@ -18,16 +12,13 @@
   color: #78e2e2;
 }
 
+/* Main content */
 
-/* Main content
-   ---------------------------------------------------------- */
-
-.index-page .biography {
+.biography {
   margin-top: 3%;
-  text-align: left;
-  font-size: 19px;
 }
 
+.biography,
 .art-page main,
 .research-page main {
   font-size: 19px;
@@ -37,22 +28,18 @@
   font-size: 20px;
 }
 
-.index-page .main-photograph {
-  margin: 0;
-  padding: 0;
-}
-
-.index-page .main-photograph figcaption {
+.main-photograph figcaption {
   margin: 0 0 10px;
 }
 
-.page-title {
-  font-size: 30px;
+/* Paragraph spacing */
+
+.biography p:not(:last-child),
+.art-page main > p:not(:last-of-type) {
+  margin-bottom: 1.42857143em;
 }
 
-
-/* Contact sidebar
-   ---------------------------------------------------------- */
+/* Contact sidebar */
 
 .site-name {
   font-family: "Oswald", sans-serif;
@@ -76,28 +63,26 @@
   font-size: 19px;
 }
 
-.contact-position {
+.contact-position,
+.contact-institution,
+.contact-location {
   font-size: 18px;
+}
+
+.contact-position,
+.contact-division {
   margin-bottom: 1em;
 }
 
 .contact-institution {
-  font-size: 18px;
   margin-bottom: 0;
 }
 
 .contact-division {
   font-size: 16px;
-  margin-bottom: 1em;
 }
 
-.contact-location {
-  font-size: 18px;
-}
-
-
-/* Social media icons
-   ---------------------------------------------------------- */
+/* Social media icons */
 
 .social-icons {
   display: flex;
@@ -107,9 +92,7 @@
 
 .social-icons img {
   display: block;
-  width: 40px;
-  height: 40px;
-  transition: transform 0.4s ease;
+  transition: transform .4s;
 }
 
 .social-icons a:hover img,
@@ -123,17 +106,13 @@
   }
 }
 
+/* Artwork */
 
-/* Artwork
-   ---------------------------------------------------------- */
-
-.art-page .art-figure {
+.art-figure {
   margin-bottom: 50px;
 }
 
-
-/* Research
-   ---------------------------------------------------------- */
+/* Research */
 
 .research-page h1 {
   margin-bottom: 50px;
@@ -147,42 +126,36 @@
   margin-bottom: 0;
 }
 
-.research-page .contribution,
-.research-page .principal-investigator {
+.contribution,
+.principal-investigator {
   font-size: 16px;
 }
 
-.research-page .figure-cooling {
+.figure-cooling {
   max-height: 180px;
   margin-bottom: 15px;
 }
 
-.research-page .figure-spectroscopy {
+.figure-spectroscopy {
   max-height: 250px;
   margin-bottom: 10px;
 }
 
-.research-page .figure-standard {
+.figure-standard {
   max-height: 250px;
   margin-bottom: 15px;
 }
 
-.research-page .video-link,
-.research-page .video-link:hover,
-.research-page .video-link:focus {
+.research-page .video-link {
   background: red;
   color: white;
   padding: 3px;
   border: 1px solid black;
-  margin: 0;
 }
 
+/* Publications */
 
-/* Publications
-   ---------------------------------------------------------- */
-
-.publications-page .article,
-.publications-page .free {
+.publications-page :is(.article, .free) {
   color: black;
   padding: 3px;
   border: 1px solid black;
@@ -196,56 +169,35 @@
   background: #b1d2ac;
 }
 
-.publications-page .article:hover,
-.publications-page .article:focus,
-.publications-page .free:hover,
-.publications-page .free:focus {
+.publications-page :is(.article, .free):is(:hover, :focus) {
   color: #23527c;
 }
 
-.publications-page .info {
+.info {
   font-size: 16px;
   margin: 0;
 }
 
-.publications-page .publication-figure {
+.publication-figure {
   max-height: 185px;
 }
 
-.publications-page .publication-list > li {
+.publication-list > li {
   padding-bottom: 1.42857143em;
 }
 
+/* Responsive images */
 
-/* Responsive image sizing
-   ---------------------------------------------------------- */
-
-/*
-   Preserve the original natural image sizing behavior
-   while allowing HTML dimensions to reserve space.
-*/
-
-img.img-responsive[width][height] {
+.img-responsive {
   width: auto;
-  height: auto;
-  max-width: 100%;
 }
 
-
-/* Vertical spacing
-   ---------------------------------------------------------- */
+/* Vertical spacing */
 
 .space-one {
-  display: block;
   height: 1.42857143em;
 }
 
 .space-two {
-  display: block;
   height: 2.85714286em;
-}
-
-.paragraph-gap {
-  display: block;
-  height: 1.42857143em;
 }
