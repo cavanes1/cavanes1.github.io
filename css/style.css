@@ -41,6 +41,12 @@ figcaption {
   font-size: 40px;
 }
 
+h1.site-name {
+  margin-top: 0;
+  margin-bottom: 0;
+  line-height: inherit;
+}
+
 .site-name a {
   color: black;
 }
